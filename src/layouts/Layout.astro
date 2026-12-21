@@ -13,7 +13,7 @@ const {
 
 const siteOrigin = Astro.site ?? new URL('https://whetstone-db.soushiman190810.workers.dev');
 const canonicalUrl = new URL(Astro.url.pathname, siteOrigin);
-const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || '1-VPT0x5tKYa5sLNyCvq3ohTZrvJOUZqm6oWfnE7TQk';
 const isHome = Astro.url.pathname === '/';
 const jsonLd = isHome
   ? {
