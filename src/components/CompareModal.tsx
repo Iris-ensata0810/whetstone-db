@@ -9,6 +9,7 @@ import {
   formatMicron,
   formatPrice,
   formatSoak,
+  formatVerificationBadge,
 } from '../lib/whetstone';
 
 interface CompareModalProps {
@@ -55,7 +56,7 @@ export const CompareModal: React.FC<CompareModalProps> = ({
               砥石スペック横並び比較（{items.length} / 4製品）
             </h2>
             <p className="text-[11px] text-slate-500 mt-0.5">
-              客観スペック（番手・平均粒径・結合剤・浸水時間・適合HRC・実勢参考価格）で横断比較
+              番手・平均粒径・結合剤・浸水時間・適合HRC・参考価格で横断比較
             </p>
           </div>
           <div className="flex items-center gap-2">
@@ -101,11 +102,16 @@ export const CompareModal: React.FC<CompareModalProps> = ({
                         >
                           {item.name}
                         </a>
-                        <div className="mt-1 flex items-center gap-1.5">
+                        <div className="mt-1 flex flex-wrap items-center gap-1.5">
                           <span
                             className={`inline-flex rounded-xs border px-1.5 py-0.5 text-[10px] font-semibold ${CATEGORY_BADGE_CLASSES[item.category]}`}
                           >
                             {CATEGORY_LABELS[item.category]}
+                          </span>
+                          <span
+                            className={`inline-flex rounded-xs px-1.5 py-0.5 text-[10px] font-semibold ${formatVerificationBadge(item.verification_status).className}`}
+                          >
+                            {formatVerificationBadge(item.verification_status).label}
                           </span>
                           <span className="font-mono text-[10px] text-slate-500">
                             {item.model_code}
@@ -252,18 +258,22 @@ export const CompareModal: React.FC<CompareModalProps> = ({
               </tr>
               <tr>
                 <td className="bg-slate-50 p-3 font-semibold text-slate-700 border-r border-slate-200 align-top">
-                  実戦フィールドノート
+                  仕様・運用メモ
                 </td>
                 {items.map((item) => (
                   <td
                     key={item.id}
                     className="p-3 text-slate-700 leading-relaxed align-top border-r border-slate-200 last:border-r-0"
                   >
-                    <ul className="space-y-1.5 list-disc pl-3.5">
-                      {item.field_notes.slice(0, 2).map((note, idx) => (
-                        <li key={idx}>{note}</li>
-                      ))}
-                    </ul>
+                    {item.field_notes.length > 0 ? (
+                      <ul className="space-y-1.5 list-disc pl-3.5">
+                        {item.field_notes.slice(0, 2).map((note, idx) => (
+                          <li key={idx}>{note}</li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <span className="text-slate-400">—</span>
+                    )}
                   </td>
                 ))}
               </tr>

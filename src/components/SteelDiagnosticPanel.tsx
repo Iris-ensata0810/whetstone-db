@@ -383,7 +383,7 @@ export const SteelDiagnosticPanel: React.FC<SteelDiagnosticPanelProps> = ({
               <div className="mt-4 rounded-sm border border-amber-200 bg-amber-50/50 p-3.5 space-y-1.5">
                 <div className="flex items-center gap-1.5 text-[11px] font-bold text-amber-900">
                   <ShieldAlert className="h-3.5 w-3.5" />
-                  運用・保管上の客観的注意点
+                  運用・保管上の注意点
                 </div>
                 <ul className="space-y-1 text-[11px] text-amber-950/90 leading-relaxed list-disc pl-4">
                   {result.advisoryNotes.map((note, idx) => (

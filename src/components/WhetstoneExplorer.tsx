@@ -26,6 +26,7 @@ import {
   formatMicron,
   formatPrice,
   formatSoak,
+  formatVerificationBadge,
 } from '../lib/whetstone';
 import { SteelDiagnosticPanel } from './SteelDiagnosticPanel';
 import { CompareModal } from './CompareModal';
@@ -219,11 +220,11 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
         onCompareStones={handleDiagnosticCompare}
       />
 
-      {/* 2. 4-Card Objective One-Click Presets */}
-      <section aria-label="客観スペック プリセット抽出">
+      {/* 2. 4-Card One-Click Presets */}
+      <section aria-label="条件プリセット抽出">
         <div className="flex items-center justify-between mb-3">
           <h2 className="text-sm font-bold text-slate-900">
-            客観条件ワンクリック抽出（全{items.length}製品）
+            条件ワンクリック抽出（全{items.length}製品）
           </h2>
           {activePreset && (
             <button
@@ -676,10 +677,15 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                           />
                         </td>
                         <td className="px-3 py-3">
-                          <div className="text-[11px] text-slate-500">
-                            {item.brand} / {item.series}
-                            <span className="ml-1.5 font-mono text-[10px] text-slate-400">
+                          <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-500">
+                            <span>{item.brand} / {item.series}</span>
+                            <span className="font-mono text-[10px] text-slate-400">
                               {item.model_code}
+                            </span>
+                            <span
+                              className={`rounded-xs px-1.5 py-0.2 text-[10px] font-semibold ${formatVerificationBadge(item.verification_status).className}`}
+                            >
+                              {formatVerificationBadge(item.verification_status).label}
                             </span>
                           </div>
                           <a
@@ -757,6 +763,11 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                         >
                           {CATEGORY_LABELS[item.category]}
                         </span>
+                        <span
+                          className={`inline-flex rounded-xs px-1.5 py-0.5 text-[10px] font-semibold ${formatVerificationBadge(item.verification_status).className}`}
+                        >
+                          {formatVerificationBadge(item.verification_status).label}
+                        </span>
                         <span className="text-[11px] text-slate-500">
                           {item.brand}
                         </span>
@@ -831,7 +842,7 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                       href={`/items/${item.id}`}
                       className="inline-flex items-center gap-1 text-xs font-bold text-sky-700 hover:underline"
                     >
-                      詳細スペック・実戦メモ
+                      詳細スペック
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   </div>
