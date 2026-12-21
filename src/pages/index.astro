@@ -1,0 +1,145 @@
+---
+import Layout from '../layouts/Layout.astro';
+import rawItems from '../data/items.json';
+import rawSteels from '../data/steels.json';
+import type { SteelItem, WhetstoneItem } from '../types/whetstone';
+import { WhetstoneExplorer } from '../components/WhetstoneExplorer';
+import { formatHrcRange } from '../lib/whetstone';
+
+const items = rawItems as WhetstoneItem[];
+const steels = rawSteels as SteelItem[];
+
+const splashCount = items.filter((i) => i.splash_and_go).length;
+const brandCount = new Set(items.map((i) => i.brand)).size;
+---
+
+<Layout title="包丁鋼材 × 市販砥石 相性診断＆スペックDB | WHETSTONE SPEC DB">
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div class="max-w-2xl">
+          <p class="text-[11px] font-mono font-semibold uppercase tracking-widest text-sky-700">
+            KNIFE STEEL × WHETSTONE OBJECTIVE SPEC DATABASE
+          </p>
+          <h1 class="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+            包丁鋼材 × 市販砥石 相性診断＆スペックDB
+          </h1>
+          <p class="mt-2.5 text-xs sm:text-sm leading-relaxed text-slate-600">
+            番手（JIS）・平均粒径（μm）・結合剤・浸水時間・適合鋼材HRCで市販砥石を横断比較。手持ち包丁の鋼材と刃の状態から最適な1〜3本ステップ構成を自動診断します。
+          </p>
+        </div>
+
+        <div class="flex items-center gap-6 border-t border-slate-100 pt-4 lg:border-t-0 lg:pt-0 text-xs">
+          <div>
+            <div class="text-slate-500">収録砥石</div>
+            <div class="mt-0.5 text-xl font-mono font-bold text-slate-900">{items.length}</div>
+          </div>
+          <div class="h-8 w-px bg-slate-200"></div>
+          <div>
+            <div class="text-slate-500">即研ぎ対応</div>
+            <div class="mt-0.5 text-xl font-mono font-bold text-sky-700">{splashCount}</div>
+          </div>
+          <div class="h-8 w-px bg-slate-200"></div>
+          <div>
+            <div class="text-slate-500">収録鋼材 / ブランド</div>
+            <div class="mt-0.5 text-xl font-mono font-bold text-slate-900">
+              {steels.length} <span class="text-xs font-normal text-slate-400">/ {brandCount}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+    <WhetstoneExplorer items={items} steels={steels} client:load />
+  </section>
+
+  <!-- Steel Reference Table -->
+  <section id="steel-reference" class="mx-auto max-w-7xl px-4 pt-6 sm:px-6">
+    <div class="rounded-sm border border-slate-200 bg-white overflow-hidden">
+      <div class="border-b border-slate-200 bg-slate-50 px-5 py-4 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold text-slate-900">
+            主要包丁鋼材 リファレンス表（HRC硬度・成分・推奨仕上げ帯域）
+          </h2>
+          <p class="text-[11px] text-slate-500 mt-0.5">
+            同じ「ステンレス」「ハガネ」でも硬度と炭化物量により適正な砥石・仕上げ番手は大きく異なります
+          </p>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-[820px] border-collapse text-left text-xs">
+          <thead>
+            <tr class="border-b border-slate-200 bg-white text-[11px] font-semibold text-slate-500">
+              <th class="px-4 py-2.5">鋼材名</th>
+              <th class="px-4 py-2.5">分類</th>
+              <th class="px-4 py-2.5">硬度 (HRC)</th>
+              <th class="px-4 py-2.5">炭素 (C) / クロム (Cr)</th>
+              <th class="px-4 py-2.5">耐錆性</th>
+              <th class="px-4 py-2.5">推奨仕上番手</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            {steels.map((steel) => (
+              <tr class="hover:bg-slate-50/70">
+                <td class="px-4 py-3">
+                  <div class="font-bold text-slate-900">{steel.name}</div>
+                  <div class="text-[11px] text-slate-500">{steel.name_en}</div>
+                </td>
+                <td class="px-4 py-3 text-slate-700">{steel.group}</td>
+                <td class="px-4 py-3 font-mono font-bold text-slate-900">
+                  {formatHrcRange(steel.hrc_min, steel.hrc_max)}
+                </td>
+                <td class="px-4 py-3 font-mono text-[11px] text-slate-700">
+                  <div>C: {steel.carbon_pct}</div>
+                  <div class="text-slate-500">Cr: {steel.chromium_pct}</div>
+                </td>
+                <td class="px-4 py-3 text-slate-700">{steel.rust_resistance}</td>
+                <td class="px-4 py-3 font-mono font-semibold text-sky-800">
+                  {steel.recommended_finish_grit}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Objective Spec Guide -->
+  <section id="spec-guide" class="mx-auto max-w-7xl px-4 pt-8 sm:px-6">
+    <div class="rounded-sm border border-slate-200 bg-white p-6">
+      <h2 class="text-sm sm:text-base font-bold text-slate-900">
+        失敗しない砥石選び：4つの客観スペック指標
+      </h2>
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 text-xs leading-relaxed">
+        <div class="border-l-2 border-sky-600 pl-3.5">
+          <div class="font-mono font-bold text-slate-900">1. 番手 (JIS) と実効粒径 (μm)</div>
+          <p class="mt-1.5 text-slate-600">
+            同じ#1000でも<strong class="text-slate-900">黒幕オレンジは粗め(#700〜#800感)</strong>、チョセラ#1000は細かめ。μmと結合剤の違いを併せて確認するのが確実。
+          </p>
+        </div>
+        <div class="border-l-2 border-emerald-600 pl-3.5">
+          <div class="font-mono font-bold text-slate-900">2. 結合剤と浸水要否</div>
+          <p class="mt-1.5 text-slate-600">
+            <strong class="text-slate-900">マグネシア系（黒幕・チョセラ）</strong>は水かけ即研ぎで速いが水没保管・急乾燥厳禁。焼成系（セラックス）は浸水10分要だが研ぎ味が柔らかい。
+          </p>
+        </div>
+        <div class="border-l-2 border-amber-600 pl-3.5">
+          <div class="font-mono font-bold text-slate-900">3. 鋼材HRCと適正番手</div>
+          <p class="mt-1.5 text-slate-600">
+            モリブデン鋼(HRC56〜58)は<strong class="text-slate-900">#1000〜#2000止め</strong>が実用的。一方ZDP-189やHAP40(HRC64+)は高密度セラミックかダイヤが効率的。
+          </p>
+        </div>
+        <div class="border-l-2 border-slate-700 pl-3.5">
+          <div class="font-mono font-bold text-slate-900">4. 面直し（平面維持）</div>
+          <p class="mt-1.5 text-slate-600">
+            砥石の中央が凹むと刃先角度が狂います。<strong class="text-slate-900">アトマ#140 / #400</strong>等の電着ダイヤで数秒平面化する習慣が切れ味を安定させます。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

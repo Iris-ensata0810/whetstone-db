@@ -1,0 +1,113 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = '包丁鋼材（VG10・青紙2号・白紙2号・銀三・SG2・HAP40・ZDP-189等）と市販砥石（シャプトン・チョセラ・スエヒロ・キング・アトマ）を番手・平均粒径・結合剤・浸水要否・適合HRCで横断比較＆最適ステップ診断できるデータベース。',
+} = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://whetstone-db.pages.dev');
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={canonicalUrl.href} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WHETSTONE SPEC DB" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl.href} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900 flex flex-col">
+    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6">
+        <a href="/" class="flex items-center gap-3 group">
+          <div class="flex h-8 w-8 items-center justify-center rounded-sm bg-slate-900 text-white font-mono font-bold text-xs group-hover:bg-sky-700 transition-colors">
+            WS
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-sm sm:text-base font-bold tracking-tight text-slate-900">
+                WHETSTONE SPEC DB
+              </span>
+              <span class="hidden sm:inline-flex items-center rounded-xs bg-slate-100 px-1.5 py-0.5 text-[10px] font-mono font-medium text-slate-600 border border-slate-200">
+                STEEL × GRIT
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm">
+          <a href="/#diagnostic" class="text-slate-700 hover:text-sky-700 transition-colors font-medium">
+            鋼材診断
+          </a>
+          <a href="/#steel-reference" class="text-slate-500 hover:text-sky-700 transition-colors hidden sm:inline">
+            鋼材HRC一覧
+          </a>
+          <a
+            href="/#spec-guide"
+            class="text-slate-500 hover:text-sky-700 transition-colors hidden md:inline"
+          >
+            スペックの見方
+          </a>
+          <a
+            href="#ugc-report"
+            class="rounded-sm border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:border-slate-900 hover:text-slate-900 transition-colors"
+          >
+            実測・知見投稿
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer id="ugc-report" class="mt-20 border-t border-slate-200 bg-white py-12">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid gap-8 md:grid-cols-2">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900 tracking-wide">WHETSTONE SPEC DB</h2>
+            <p class="mt-2.5 text-xs leading-relaxed text-slate-600 max-w-md">
+              番手（JIS）・平均粒径（μm）・結合剤・砥粒材質・浸水時間・適合HRCレンジから、手持ち包丁に合う砥石構成を調べるための比較データベースです。
+            </p>
+          </div>
+          <div class="rounded-sm border border-slate-200 bg-slate-50 p-5">
+            <h3 class="text-xs font-bold text-slate-800 uppercase tracking-wider">
+              実測データ提供・誤り指摘 (UGC)
+            </h3>
+            <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">
+              型番変更・実測寸法/重量・特定鋼材での研ぎ感やヒビ割れ対策など、各砥石の詳細ページからテンプレートまたはフォームで報告できます。
+            </p>
+          </div>
+        </div>
+        <div class="mt-8 border-t border-slate-200 pt-4 text-[11px] text-slate-500 flex flex-wrap justify-between gap-2">
+          <span>&copy; 2026 WHETSTONE SPEC DB Project</span>
+          <span>Objective Static Spec Database (No Star Ratings)</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

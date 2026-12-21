@@ -1,0 +1,851 @@
+[
+  {
+    "id": "shapton-kuromaku-220",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 モス #220（荒砥）",
+    "model_code": "K0706",
+    "category": "rough",
+    "grit_jis": 220,
+    "micron": 67,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "炭化ケイ素(GC/C)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 450,
+    "base_included": true,
+    "recommended_hrc_min": 55,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 3400,
+    "official_notes": "刃こぼれ修正・出刃や厚刃の刃付け直し向けの荒砥。水かけ即研ぎ対応で、収納ケースがそのまま砥石台になる設計。",
+    "field_notes": [
+      "r/sharpening等で『#120ホワイトより研削コントロールがしやすく、GC砥粒で欠け修正スピードが非常に速い』と報告あり。",
+      "マグネシア系結合剤のため長時間の水没保管（パーマソーク）は劣化・軟化の原因になり、使用後は陰干し乾燥が推奨される。",
+      "荒砥ゆえ減りが早めのため、アトマ#140等の面直しダイヤとの併用が実務上の定番。"
+    ],
+    "pros": [
+      "水かけ即研ぎで欠け修正・刃先形成が迅速",
+      "ケースが滑り止め付き砥石台を兼ねる",
+      "高硬度鋼（青紙スーパー・SG2等）の小さな欠けにも対応"
+    ],
+    "cons": [
+      "研ぎ傷が深いため、直接#1000へ飛ぶと傷消しに時間がかかる（#320〜#500経由が理想）",
+      "平面維持の頻度が高い"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕シリーズ", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-kuromaku-320",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 ブルーブラック #320（荒砥）",
+    "model_code": "K0709",
+    "category": "rough",
+    "grit_jis": 320,
+    "micron": 46,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 460,
+    "base_included": true,
+    "recommended_hrc_min": 55,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 3600,
+    "official_notes": "刃こぼれ直しや長期間研いでいない鈍刃の切り刃形成向け。黒幕#1000へ繋ぐ前段の荒砥として位置付けられている。",
+    "field_notes": [
+      "r/sharpeningや国内研ぎ掲示板で『黒幕#1000へ直接繋げる荒砥の最適解』として高頻度で推奨される。",
+      "初期出荷時は表面がやや滑るため、使用前に面直しで薄く一皮剥くと本来の研削力が出る。",
+      "やや泥が出やすく、自生発刃が効くため目詰まりしにくい。"
+    ],
+    "pros": [
+      "#220より傷が浅く、#1000へ無理なくステップアップ可能",
+      "浸水不要ですぐに刃欠け修理・ベベル再形成に入れる",
+      "高硬度ステンレス〜炭素鋼まで幅広く削れる"
+    ],
+    "cons": [
+      "黒幕#1000に比べると砥石の減り（凹み）が速い",
+      "水没保管・急乾燥はクラック原因になる"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕シリーズ", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-kuromaku-1000",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 オレンジ #1000（中砥）",
+    "model_code": "K0702",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": 14.7,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 480,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 3900,
+    "official_notes": "「中砥だが荒砥がいらないほどよく切れる」をコンセプトとしたシャプトンの代表的中砥石。水かけ即研ぎ・台兼用ケース付属。",
+    "field_notes": [
+      "r/sharpening / r/chefknivesおよび国内ユーザー間で『表記#1000だが実研削力・刃先の粗さは他社#700〜#800相当』という共通認識がある。",
+      "1本運用で鈍った家庭包丁からVG10・SG2まで素早くカエリを出せる反面、繊細な仕上げを求める場合は#2000〜#5000への接続が推奨される。",
+      "硬口寄りのため減りが遅く、平面維持コストが低い。"
+    ],
+    "pros": [
+      "浸水0分で即研ぎ可能、準備と片付けが最小限",
+      "同番手帯でトップクラスの研削スピード（実効#700〜#800感）",
+      "硬く減りにくいため長期的なコスパが高い"
+    ],
+    "cons": [
+      "研ぎ傷が他社#1000よりやや粗く、繊細な和包丁の仕上げ単体には粗め",
+      "研ぎ味はやや硬質（カツカツ感）で、軟口ビトリファイドほどの吸い付き感はない"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕 オレンジ#1000", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-kuromaku-1500",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 ブルー #1500（中砥）",
+    "model_code": "K0707",
+    "category": "medium",
+    "grit_jis": 1500,
+    "micron": 9.8,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 480,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 4200,
+    "official_notes": "オレンジ#1000より繊細な刃先を1本で作りたい用途に向けた中砥。ステンレス・ハガネ問わず日常メンテナンスに適合。",
+    "field_notes": [
+      "国内研ぎユーザーから『オレンジ#1000は粗すぎるが、グリーン#2000ではやや削れが遅い場合のちょうど中間』として選ばれる。",
+      "他社標準#1000〜#1200相当の実効粒度感で、1本完結の日常研ぎに向く。"
+    ],
+    "pros": [
+      "1本運用で実用的な食い付きと滑らかさを両立",
+      "水かけ即研ぎ・台付きケースで取り回しが良い",
+      "オレンジ#1000より刃先のチッピングリスクを抑えやすい"
+    ],
+    "cons": [
+      "大きく鈍った包丁の刃付け直しにはオレンジ#1000より時間がかかる",
+      "すでに#1000を持っている場合はステップ差が小さい"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕 ブルー#1500", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-kuromaku-2000",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 グリーン #2000（中仕上砥）",
+    "model_code": "K0703",
+    "category": "medium",
+    "grit_jis": 2000,
+    "micron": 7.35,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 490,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 4600,
+    "official_notes": "中砥と仕上砥の中間ポジション。オレンジ#1000の次工程、または切れ味が落ちきる前の日常タッチアップ用として設計。",
+    "field_notes": [
+      "r/sharpening等で『洋包丁（VG10・モリブデン・SG2）の最終仕上げとして最も実用的（トマトの皮に噛む微細ギザ刃が残る）』と高評価。",
+      "オレンジ#1000より明らかに滑らかな研ぎ味になり、カエリ取り（デバリング）も容易。"
+    ],
+    "pros": [
+      "洋包丁の最終仕上げ兼タッチアップ用として万能",
+      "食材への食い付き（バイト感）と滑らかさのバランスが優秀",
+      "水かけ即研ぎ対応で日常の軽いタッチアップが数分で完了"
+    ],
+    "cons": [
+      "刺身包丁（柳刃）の完全鏡面・極細仕上げには#5000以上が別途必要",
+      "完全に鈍った包丁を最初から研ぎ直す用途には不向き"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕 グリーン#2000", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-kuromaku-5000",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 エンジ #5000（仕上砥）",
+    "model_code": "K0704",
+    "category": "finish",
+    "grit_jis": 5000,
+    "micron": 2.94,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 500,
+    "base_included": true,
+    "recommended_hrc_min": 59,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 5500,
+    "official_notes": "刃先に艶と滑らかな切れ味を与える標準仕上砥。和包丁・高硬度ステンレス包丁の仕上げ工程向け。",
+    "field_notes": [
+      "r/sharpening等では『結合が硬くガラス質な研ぎ感で、フィードバックは控えめだが平面維持と速い艶出しに強い』と評される。",
+      "モリブデン鋼(HRC56-58)ではオーバーポリッシュになりやすい一方、銀三・白紙・青紙・SG2では切り口の滑らかさが際立つ。",
+      "目詰まりしやすいため、名倉やダイヤでの軽い表面リフレッシュが有効。"
+    ],
+    "pros": [
+      "浸水不要で#5000仕上げがすぐに行える",
+      "非常に硬く減りにくいため、平面が崩れにくい",
+      "炭素鋼・銀三・SG2の押し切り性能を引き上げる"
+    ],
+    "cons": [
+      "研ぎ味が硬く滑るように感じやすい（好みの分かれるフィードバック）",
+      "軟らかいステンレス鋼だとトマトの皮で滑りやすくなる場合がある"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕 エンジ#5000", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-kuromaku-8000",
+    "brand": "シャプトン",
+    "series": "刃の黒幕",
+    "name": "刃の黒幕 メロン #8000（極細仕上砥）",
+    "model_code": "K0710",
+    "category": "finish",
+    "grit_jis": 8000,
+    "micron": 1.84,
+    "binder_type": "セラミック(マグネシア系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×15",
+    "weight_g": 510,
+    "base_included": true,
+    "recommended_hrc_min": 61,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 7800,
+    "official_notes": "刺身包丁・鉋・ノミなどの鏡面仕上げ・最終研ぎ向けの極細仕上砥。1.84μmの均一砥粒。",
+    "field_notes": [
+      "白紙2号・青紙2号の柳刃包丁や薄刃包丁の最終仕上げとして定番。エンジ#5000より僅かにしっとりした研ぎ味という報告が多い。",
+      "一般家庭の三徳・牛刀では#8000まで上げると食材への引っ掛かりが減りすぎるため、主に和包丁・刺身用途向け。"
+    ],
+    "pros": [
+      "水かけ即研ぎで#8000の鏡面仕上げが可能",
+      "白紙・青紙の刺身断面を極めて滑らかに仕上げられる",
+      "エンジ#5000より目詰まり感が穏やかという声が多い"
+    ],
+    "cons": [
+      "価格が高めで、日常の洋包丁メンテにはオーバースペックになりやすい",
+      "#1000から直接飛ぶと傷が消えないため#3000〜#5000の中継が必要"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 刃の黒幕 メロン#8000", "url": "https://shapton.co.jp/products/kuromaku/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-rockstar-500",
+    "brand": "シャプトン",
+    "series": "ロックスター",
+    "name": "シャプトン ロックスター #500（荒〜中砥）",
+    "model_code": "60102",
+    "category": "rough",
+    "grit_jis": 500,
+    "micron": 29.4,
+    "binder_type": "セラミック(高密度ホワイトアルミナ系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×10",
+    "weight_g": 370,
+    "base_included": false,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 67,
+    "price_jpy_est": 4400,
+    "official_notes": "ガラスストーン同等の超高密度砥石層をガラス板なし・厚み10mm（有効研削層はガラスストーンの倍）で実現した新世代シリーズ。",
+    "field_notes": [
+      "r/sharpeningで『Shapton Glass #500の事実上の後継・高コスパ版』として極めて高い支持を集める。",
+      "29.4μmの均一な砥粒により、HAP40やZDP-189のような高硬度粉末鋼でも空滑りしにくく、鈍刃の立ち上げ〜小欠け修正に最適。",
+      "砥石台は付属しないため、別途砥石ホルダー（研ぎ台）が必要。"
+    ],
+    "pros": [
+      "高密度砥粒でZDP-189・HAP40・SG2など超高硬度鋼に強い",
+      "厚み10mmまるごと使用可能で、ガラスストーンより長寿命・低価格",
+      "黒幕#320より傷が整っており、#1000〜#2000へ滑らかに繋がる"
+    ],
+    "cons": [
+      "砥石台・ケースが付属しないため別途ホルダーが必要",
+      "大きな刃欠け（2mm以上）の修正には#140〜#220の方が速い"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 ロックスターシリーズ", "url": "https://shapton.co.jp/products/rockstar/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-rockstar-1000",
+    "brand": "シャプトン",
+    "series": "ロックスター",
+    "name": "シャプトン ロックスター #1000（中砥）",
+    "model_code": "60201",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": 14.7,
+    "binder_type": "セラミック(高密度ホワイトアルミナ系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×10",
+    "weight_g": 380,
+    "base_included": false,
+    "recommended_hrc_min": 58,
+    "recommended_hrc_max": 67,
+    "price_jpy_est": 4600,
+    "official_notes": "均質・高密度な14.7μmホワイトアルミナ砥粒を採用。粉末ハイスや高硬度ステンレス鋼でも安定した研削力を発揮する中砥。",
+    "field_notes": [
+      "黒幕オレンジ#1000と同一の公称14.7μmだが、研ぎ傷の均一性と高硬度鋼への食いつきはロックスターの方が上という比較報告が多い。",
+      "研ぎ減りが極めて遅く、面直し頻度を最小限に抑えられる。"
+    ],
+    "pros": [
+      "SG2・HAP40・ZDP-189など高硬度鋼で安定した研削力",
+      "研ぎ傷が均一でカエリ取りがスムーズ",
+      "減りが遅く平面精度が長持ちする"
+    ],
+    "cons": [
+      "砥石台別売（単体では高さ10mmと低いためホルダー必須）",
+      "黒幕オレンジよりやや高価で、軟らかい家庭包丁には黒幕でも十分"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 ロックスターシリーズ", "url": "https://shapton.co.jp/products/rockstar/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "shapton-rockstar-3000",
+    "brand": "シャプトン",
+    "series": "ロックスター",
+    "name": "シャプトン ロックスター #3000（仕上砥）",
+    "model_code": "60302",
+    "category": "finish",
+    "grit_jis": 3000,
+    "micron": 4.9,
+    "binder_type": "セラミック(高密度ホワイトアルミナ系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×10",
+    "weight_g": 380,
+    "base_included": false,
+    "recommended_hrc_min": 59,
+    "recommended_hrc_max": 67,
+    "price_jpy_est": 5800,
+    "official_notes": "4.9μmの高密度仕上砥。ロックスター#500や#1000からのステップアップで、高硬度鋼の鋭利さと実用バイト感を両立する仕上げ向け。",
+    "field_notes": [
+      "『#500 → #3000』の2本ミニマル構成がr/sharpening等で高硬度ステンレス・粉末ハイス向けの実戦的セットとして人気。",
+      "黒幕エンジ#5000ほど滑りすぎず、研ぎ感と仕上げ切れ味のバランスが良い。"
+    ],
+    "pros": [
+      "4.9μmは洋包丁・和包丁双方で実用性が高いスイートスポット番手",
+      "高硬度粉末鋼（SG2/HAP40/ZDP-189）でも確実にエッジを微細化",
+      "水かけ即研ぎでタッチアップ用途にも優秀"
+    ],
+    "cons": [
+      "砥石台・収納ケースは別売",
+      "鏡面性を極限まで求める場合は#6000〜#8000が別途必要"
+    ],
+    "sources": [
+      { "label": "シャプトン公式 ロックスターシリーズ", "url": "https://shapton.co.jp/products/rockstar/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "naniwa-chosera-400",
+    "brand": "ナニワ研磨工業",
+    "series": "チョセラ / プロ",
+    "name": "ナニワ チョセラ（プロ） #400（荒砥）",
+    "model_code": "SS-400 / P-304",
+    "category": "rough",
+    "grit_jis": 400,
+    "micron": 35,
+    "binder_type": "セラミック(マグネシア)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×25",
+    "weight_g": 820,
+    "base_included": true,
+    "recommended_hrc_min": 55,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 7800,
+    "official_notes": "マグネシアセメント製法による高密度・高研削力のプロ向け荒砥。チョセラ（台付き25mm厚・ドレッシングストーン付属）とプロ（台なし20mm厚）は同一砥石層。",
+    "field_notes": [
+      "r/sharpening等で『#400とは思えないほど滑らかで均質な研ぎ味と圧倒的な研削力』と評される名作荒砥。",
+      "マグネシア結合剤は長時間の浸水や直射日光・ドライヤーでの急乾燥で細かいひび割れ（クレージング）が起きやすいため、水かけ使用＋自然陰干しが鉄則。"
+    ],
+    "pros": [
+      "荒砥ながら研ぎ味が非常に滑らかでフィードバックが明確",
+      "25mm厚（台なしプロは20mm厚）で長寿命",
+      "#400単体から#1000〜#3000へ美しく繋げる均一な研ぎ傷"
+    ],
+    "cons": [
+      "価格が高め（シャプトン荒砥の約2倍）",
+      "マグネシア特有の保管注意（水没禁止・急乾燥厳禁）がある"
+    ],
+    "sources": [
+      { "label": "ナニワ研磨工業公式 チョセラ・プロシリーズ", "url": "https://www.naniwa-kenma.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "naniwa-chosera-800",
+    "brand": "ナニワ研磨工業",
+    "series": "チョセラ / プロ",
+    "name": "ナニワ チョセラ（プロ） #800（中砥）",
+    "model_code": "SS-800 / P-308",
+    "category": "medium",
+    "grit_jis": 800,
+    "micron": 19,
+    "binder_type": "セラミック(マグネシア)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×25",
+    "weight_g": 840,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 8800,
+    "official_notes": "プロ料理人・研ぎ愛好家から絶大な支持を得るマグネシア製法の中砥石。高い研削力としっとりした研ぎ感を両立。",
+    "field_notes": [
+      "r/sharpening / r/chefknivesで『表記#800だが仕上がりのきめ細かさは他社#1000〜#1200相当、それでいて研削力は#800級』と評価されるベンチマーク砥石。",
+      "チョセラ#800＋チョセラ#3000の2本組は世界中のプロ・愛好家における王道コンビネーション。",
+      "水没保管や急激な乾燥で表面に細かなクラックが入る個体報告があるため、必ず水かけ即研ぎ＋陰干し運用とする。"
+    ],
+    "pros": [
+      "研削力・研ぎ味の心地よさ・仕上がり精度のバランスが極めて高い",
+      "水かけ即研ぎ対応で、カエリの感触が指先に伝わりやすい",
+      "厚み25mm（プロ版20mm）でプロ用途でも長年使える"
+    ],
+    "cons": [
+      "中砥としては高価格帯",
+      "マグネシア結合剤のため保管時の急乾燥・浸け置きに注意が必要"
+    ],
+    "sources": [
+      { "label": "ナニワ研磨工業公式 チョセラ・プロシリーズ", "url": "https://www.naniwa-kenma.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "naniwa-chosera-1000",
+    "brand": "ナニワ研磨工業",
+    "series": "チョセラ / プロ",
+    "name": "ナニワ チョセラ（プロ） #1000（中砥）",
+    "model_code": "SS-1000 / P-310",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": 15,
+    "binder_type": "セラミック(マグネシア)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×25",
+    "weight_g": 850,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 9500,
+    "official_notes": "チョセラシリーズの中核となる#1000中砥石。高密度マグネシア結合剤により、少ないストロークで均一な刃先を形成。",
+    "field_notes": [
+      "シャプトン黒幕#1000と比較して『より細かく滑らかな仕上がり（実効#1200〜#1500感）で、刃の吸い付き感が強い』という比較検証が多数。",
+      "1本で日常の洋包丁〜和包丁を高品位に仕上げたい場合に選ばれることが多い。",
+      "チョセラ#800と同様、浸け置き厳禁・自然乾燥必須。"
+    ],
+    "pros": [
+      "他社#1000より一段きめ細かい仕上がりで1本完結力が高い",
+      "吸い付くような研ぎ味で角度維持のフィードバックが明瞭",
+      "高硬度鋼（青紙・SG2・VG10）でもスムーズに刃がつく"
+    ],
+    "cons": [
+      "価格が約1万円クラスと高価",
+      "鈍りきった刃の削り落とし速度ではチョセラ#800や黒幕#1000に一歩譲る"
+    ],
+    "sources": [
+      { "label": "ナニワ研磨工業公式 チョセラ・プロシリーズ", "url": "https://www.naniwa-kenma.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "naniwa-chosera-3000",
+    "brand": "ナニワ研磨工業",
+    "series": "チョセラ / プロ",
+    "name": "ナニワ チョセラ（プロ） #3000（仕上砥）",
+    "model_code": "SS-3000 / P-330",
+    "category": "finish",
+    "grit_jis": 3000,
+    "micron": 5,
+    "binder_type": "セラミック(マグネシア)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×25",
+    "weight_g": 880,
+    "base_included": true,
+    "recommended_hrc_min": 58,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 13500,
+    "official_notes": "ナニワのフラッグシップ級仕上砥石。5μm砥粒とマグネシア結合剤により、切れ味の鋭さと微細な掛かりを高度に両立。",
+    "field_notes": [
+      "r/sharpening等で『迷ったらチョセラ#3000が最終仕上砥の到達点』と評されるほどの定番。実効仕上がりは他社#4000〜#5000に近い滑らかさがありつつ食い付きを失わない。",
+      "タッチアップ用としても優秀で、切れ味が少し落ちたVG10や青紙2号を数往復で復活させられる。",
+      "高番手マグネシア砥石のため、乾燥時の温度変化・直射日光によるヒビ割れ防止を徹底する必要がある。"
+    ],
+    "pros": [
+      "研ぎ味・カエリ除去のしやすさ・仕上げの鋭さが極めて高水準",
+      "洋包丁のトマト切りから和包丁の日常仕上げまで幅広く対応",
+      "水かけ即研ぎで日々のタッチアップに最適"
+    ],
+    "cons": [
+      "市販仕上砥の中でもトップクラスに高価（約13,500円）",
+      "保管環境（急乾燥・凍結・浸水）にデリケート"
+    ],
+    "sources": [
+      { "label": "ナニワ研磨工業公式 チョセラ・プロシリーズ", "url": "https://www.naniwa-kenma.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "naniwa-goken-kagayaki-1000",
+    "brand": "ナニワ研磨工業",
+    "series": "エビ印 剛研 輝",
+    "name": "ナニワ 剛研 輝（かがやき） #1000（中砥）",
+    "model_code": "NK-2010",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": null,
+    "binder_type": "セラミック(マグネシア/レジノイド系)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×70×20",
+    "weight_g": 650,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 64,
+    "price_jpy_est": 5200,
+    "official_notes": "ナニワの上位シリーズ「剛研」の中核モデル。20mm厚の砥石に専用収納ケース兼砥石台が付属し、水かけ即研ぎに対応。",
+    "field_notes": [
+      "チョセラより価格を抑えつつ、ナニワらしいしっとりとした研ぎ感と20mmの十分な厚みを備えるコストパフォーマンス機として国内評価が高い。",
+      "シャプトン黒幕#1000の硬質な研ぎ味が苦手なユーザーの乗り換え先としてもよく挙がる。"
+    ],
+    "pros": [
+      "チョセラの約半額で20mm厚・ケース兼砥石台付き",
+      "シャプトン黒幕よりややマイルドで吸い付きのある研ぎ味",
+      "水かけ即研ぎ対応で日常使いしやすい"
+    ],
+    "cons": [
+      "メーカー公式の平均粒径（μm）は非公表",
+      "超高硬度粉末鋼（ZDP-189等）での研削速度はチョセラ・ロックスターにやや劣る"
+    ],
+    "sources": [
+      { "label": "ナニワ研磨工業公式 剛研 輝シリーズ", "url": "https://www.naniwa-kenma.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "suehiro-cerax-1000",
+    "brand": "スエヒロ",
+    "series": "セラックス",
+    "name": "スエヒロ セラックス CR-1000（#1000 中砥）",
+    "model_code": "CR-1000 / 1010",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": null,
+    "binder_type": "ビトリファイド(焼成)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": false,
+    "soak_minutes": 10,
+    "dimensions_mm": "205×73×23",
+    "weight_g": 780,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 64,
+    "price_jpy_est": 4300,
+    "official_notes": "浸水式の焼成セラミック中砥石。23mmの厚みと水研ぎ用ケース・名倉（修正用小砥石）が付属するスエヒロの定番モデル。",
+    "field_notes": [
+      "r/sharpening / r/chefknivesで『浸水タイプの中砥ならセラックス#1000が研ぎ味・泥の出方・コスパの全てで鉄板』と定評がある。",
+      "適度な砥泥（スラリー）が出て刃当たりが非常に柔らかく、白紙・青紙の和包丁の霞（かすみ）仕上げの下地作りにも好まれる。",
+      "10分程度の事前浸水が必要で、使用後の乾燥にも1〜2日かかる。"
+    ],
+    "pros": [
+      "ビトリファイド焼成ならではのクリーミーで心地よい研ぎ味",
+      "23mm厚＋台兼用ケース＋名倉付属で4,000円台の高コスパ",
+      "炭素鋼（白紙・青紙）や銀三鋼との相性が抜群"
+    ],
+    "cons": [
+      "使用前に約10分の浸水が必要（水かけ即研ぎ不可）",
+      "シャプトン・チョセラより軟口のため減りがやや速く面直し頻度が高い"
+    ],
+    "sources": [
+      { "label": "スエヒロ公式 CERAX（セラックス）シリーズ", "url": "https://www.suehiro-toishi.com/category/cerax/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "suehiro-debado-md100",
+    "brand": "スエヒロ",
+    "series": "デバド",
+    "name": "スエヒロ デバド MD-100（#1000 中砥）",
+    "model_code": "MD-100",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": null,
+    "binder_type": "ビトリファイド(焼成・非吸水性)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "205×73×23",
+    "weight_g": 820,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 66,
+    "price_jpy_est": 8500,
+    "official_notes": "非吸水性焼成製法により、浸水不要（水かけ即研ぎ）でありながら焼成砥石特有の滑らかな研ぎ感と耐久性を実現したプロ向け上位中砥。",
+    "field_notes": [
+      "マグネシア系（チョセラ等）と異なり焼成（ビトリファイド）ベースのため、経年劣化や乾燥ヒビ割れのリスクが極めて低い点がプロに評価されている。",
+      "研ぎ味はシャプトン黒幕よりマイルドで、セラックスより硬く減りにくい中間的なバランス。"
+    ],
+    "pros": [
+      "非吸水性焼成で水かけ即研ぎ対応かつヒビ割れ耐性が高い",
+      "23mm厚の大型サイズでプロ現場の長期運用に耐える",
+      "高硬度鋼（青紙スーパー・SG2等）にも安定して対応"
+    ],
+    "cons": [
+      "セラックス#1000の約2倍の価格帯",
+      "公称平均粒径（μm）は非公表"
+    ],
+    "sources": [
+      { "label": "スエヒロ公式 DEBADO（デバド）シリーズ", "url": "https://www.suehiro-toishi.com/category/debado/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "suehiro-rika-5000",
+    "brand": "スエヒロ",
+    "series": "リカ",
+    "name": "スエヒロ リカ（RIKA） #5000（仕上砥）",
+    "model_code": "5000-DN / 5000-R",
+    "category": "finish",
+    "grit_jis": 5000,
+    "micron": null,
+    "binder_type": "ビトリファイド(焼成)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": false,
+    "soak_minutes": 10,
+    "dimensions_mm": "206×73×23",
+    "weight_g": 780,
+    "base_included": false,
+    "recommended_hrc_min": 58,
+    "recommended_hrc_max": 65,
+    "price_jpy_est": 5400,
+    "official_notes": "スエヒロの定番浸水式#5000仕上砥。クリーミーな砥泥が出やすく、和包丁の美しい霞仕上げと滑らかな切れ味の両立で知られる。",
+    "field_notes": [
+      "r/sharpening / r/chefknivesで『セラックス#1000 → リカ#5000』は浸水派の黄金コンビとして長年推奨されている。",
+      "シャプトン黒幕#5000（硬質・鏡面寄り）と対照的に、しっとり吸い付く研ぎ味で和包丁の切り刃の霞（コントラスト）を出しやすい。"
+    ],
+    "pros": [
+      "吸い付くような研ぎ味で刃先の角度感覚が掴みやすい",
+      "和包丁（白紙・青紙・銀三）の霞仕上げに好適",
+      "5,000円台で23mm厚とコストパフォーマンス良好"
+    ],
+    "cons": [
+      "約10分の事前浸水が必要（型番により台なしモデルあり）",
+      "軟口寄りのため減りが速く、こまめな面直しが推奨される"
+    ],
+    "sources": [
+      { "label": "スエヒロ公式 RIKA #5000", "url": "https://www.suehiro-toishi.com/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "king-deluxe-1000",
+    "brand": "松永トイシ",
+    "series": "キングデラックス",
+    "name": "キングデラックス #1000（標準型 中砥）",
+    "model_code": "K-45 / #1000",
+    "category": "medium",
+    "grit_jis": 1000,
+    "micron": null,
+    "binder_type": "レジノイド(多孔質軟口)",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": false,
+    "soak_minutes": 10,
+    "dimensions_mm": "207×66×34",
+    "weight_g": 890,
+    "base_included": false,
+    "recommended_hrc_min": 54,
+    "recommended_hrc_max": 62,
+    "price_jpy_est": 2200,
+    "official_notes": "日本で半世紀以上親しまれる定番の浸水式レジノイド中砥石。34mmの極厚仕様と手頃な価格で家庭用・入門用の基準機。",
+    "field_notes": [
+      "多孔質で水を多く吸うため、10分前後の浸水と研ぎ中の頻繁な差し水が必要。軟口で砥泥が豊富に出て、白紙・青紙や一般的なステンレス鋼は柔らかく研げる。",
+      "一方、SG2・HAP40・ZDP-189等の高硬度粉末鋼では砥石ばかり減って鋼が削れにくいため、高硬度鋼メインにはセラミック系が推奨される。",
+      "減りが早いため、面直しを怠るとすぐに中央が凹む点に注意。"
+    ],
+    "pros": [
+      "2,000円前後・34mm厚と圧倒的な入手性と導入しやすさ",
+      "豊富な砥泥で炭素鋼（白紙・青紙）の霞出しや練習用途に優秀",
+      "刃当たりが柔らかく初心者でも研ぎ感触が分かりやすい"
+    ],
+    "cons": [
+      "10分以上の浸水が必要で、使用後の乾燥にも時間がかかる",
+      "非常に軟らかく減りが速い（こまめな面直しが必須）",
+      "HRC63以上の高硬度粉末鋼（SG2/HAP40/ZDP-189）には研削力不足"
+    ],
+    "sources": [
+      { "label": "松永トイシ公式 キングデラックス", "url": "https://www.matsunaga-corp.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "king-s1-6000",
+    "brand": "松永トイシ",
+    "series": "キング仕上砥",
+    "name": "キング仕上砥 S-1 #6000（台付）",
+    "model_code": "S-1",
+    "category": "finish",
+    "grit_jis": 6000,
+    "micron": null,
+    "binder_type": "レジノイド",
+    "abrasive_material": "アルミナ(WA/A)",
+    "splash_and_go": false,
+    "soak_minutes": 3,
+    "dimensions_mm": "210×73×22",
+    "weight_g": 750,
+    "base_included": true,
+    "recommended_hrc_min": 58,
+    "recommended_hrc_max": 64,
+    "price_jpy_est": 3500,
+    "official_notes": "プラスチック台付きの定番#6000仕上砥。浸水時間は数分と短めで、キングデラックス#1000からのステップアップ先として定番。",
+    "field_notes": [
+      "3,000円台で手に入る#6000仕上砥として長年定番。白紙・青紙の和包丁では滑らかな艶と切れ味を安価に体験できる。",
+      "レジノイド系のため長時間の水没保管は軟化・剥離を招く。短時間（2〜3分）の水濡らし程度で使うのが実務的。"
+    ],
+    "pros": [
+      "3,500円前後で台付き#6000仕上砥を導入可能",
+      "キング#1000より浸水時間が短く扱いやすい",
+      "炭素鋼の和包丁・三徳の仕上げ入門に好適"
+    ],
+    "cons": [
+      "高硬度粉末鋼（HAP40/ZDP-189）では研磨スピードが落ちる",
+      "やや目詰まりしやすいため、名倉や表面清掃を挟むと安定する"
+    ],
+    "sources": [
+      { "label": "松永トイシ公式 キング仕上砥 S-1", "url": "https://www.matsunaga-corp.co.jp/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "tsuboman-atoma-140",
+    "brand": "ツボ万",
+    "series": "アトマエコノミー",
+    "name": "ツボ万 アトマエコノミー #140（荒目・面直し/荒研ぎ）",
+    "model_code": "ATM75-1.4E",
+    "category": "flattening",
+    "grit_jis": 140,
+    "micron": 105,
+    "binder_type": "電着ダイヤモンド",
+    "abrasive_material": "ダイヤモンド",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×75×12",
+    "weight_g": 540,
+    "base_included": true,
+    "recommended_hrc_min": 54,
+    "recommended_hrc_max": 70,
+    "price_jpy_est": 7900,
+    "official_notes": "アルミ台金にダイヤモンド砥粒をクラスター（ドット）状に電着したプレート。砥石の面直しと包丁の大幅な刃欠け修正の双方に使用可能。替刃シート交換対応。",
+    "field_notes": [
+      "世界中の研ぎコミュニティ（r/sharpening・国内プロ）で『砥石の面直しプレートの絶対的デファクトスタンダード』とされる1枚。",
+      "ドット配置により面直し時に砥石へ張り付き（水膜吸着）にくく、シャプトン・チョセラ・スエヒロ等の全番手を数秒〜数十秒で完全に平面化できる。",
+      "新品時はダイヤの角が立っているため、刃物を直接研ぐ場合は軽い筆圧で使うとダイヤ脱落を防ぎ長持ちする。"
+    ],
+    "pros": [
+      "あらゆる市販砥石の面直しを最速かつ高精度で完了できる定番機",
+      "ドット電着構造で水膜張り付きが起きにくい",
+      "替刃（シート）のみの交換が可能で長期運用コストを抑制",
+      "ZDP-189等の超硬鋼の大欠け修正にも対応"
+    ],
+    "cons": [
+      "強い筆圧で包丁を研ぐとダイヤ砥粒が早期脱落しやすい",
+      "#140は極めて粗いため、仕上砥（#3000以上）の面直し後は名倉等で表面を軽く均すと傷が残りにくい"
+    ],
+    "sources": [
+      { "label": "ツボ万公式 アトマエコノミー", "url": "https://www.tsuboman.com/" }
+    ],
+    "last_verified": "2026-12"
+  },
+  {
+    "id": "tsuboman-atoma-400",
+    "brand": "ツボ万",
+    "series": "アトマエコノミー",
+    "name": "ツボ万 アトマエコノミー #400（中目・面直し/高硬度荒研ぎ）",
+    "model_code": "ATM75-4E",
+    "category": "flattening",
+    "grit_jis": 400,
+    "micron": 37,
+    "binder_type": "電着ダイヤモンド",
+    "abrasive_material": "ダイヤモンド",
+    "splash_and_go": true,
+    "soak_minutes": 0,
+    "dimensions_mm": "210×75×12",
+    "weight_g": 540,
+    "base_included": true,
+    "recommended_hrc_min": 56,
+    "recommended_hrc_max": 70,
+    "price_jpy_est": 7900,
+    "official_notes": "中目#400（37μm）の電着ダイヤモンドプレート。中砥〜仕上砥の面直し、および高硬度鋼（HAP40・ZDP-189等）の荒研ぎ・小欠け修正に適合。",
+    "field_notes": [
+      "中砥（#1000）〜仕上砥（#5000〜#8000）の面直し用として『#140より砥石表面に深い溝を残しにくく、そのまま研ぎに戻れる』と愛好家に支持される。",
+      "ZDP-189やHAP40などの高耐摩耗鋼を軽く刃付け直しする際の荒研ぎプレートとしても非常に効率的。"
+    ],
+    "pros": [
+      "中砥・仕上砥の面直し時に表面を荒らしすぎない",
+      "HAP40・ZDP-189など超高硬度鋼の刃付け直し・小欠け修正に最適",
+      "平面が一切凹まず、替刃シートでリフレッシュ可能"
+    ],
+    "cons": [
+      "大きく凹んだ荒砥の面直し速度ではアトマ#140に劣る",
+      "電着ダイヤ特有のシャリシャリした研ぎ傷になるため中砥#1000以上での後処理が推奨"
+    ],
+    "sources": [
+      { "label": "ツボ万公式 アトマエコノミー", "url": "https://www.tsuboman.com/" }
+    ],
+    "last_verified": "2026-12"
+  }
+]
