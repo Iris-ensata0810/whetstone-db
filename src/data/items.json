@@ -413,8 +413,8 @@
     "recommended_hrc_max": 66,
     "high_carbide_capable": true,
     "price_jpy_est": 7800,
-    "verification_status": "販売店",
-    "official_notes": "マグネシア製法による高研削荒砥。台付きチョセラ（SS-400 / 25mm厚）と台なしプロフェッショナル（P-304 / 20mm厚）が流通。平均粒径(μm)は非公表。",
+    "verification_status": "公式",
+    "official_notes": "ナニワ研磨工業公式記載（SS-400 / 210×70×25mm / JAN: 4955571255136 / ドレッシングストーン付 / 水に浸ける必要はありません）。台なし20mm厚仕様（P-304）も流通。平均粒径(μm)は非公表。",
     "field_notes": [
       "マグネシア結合剤は長時間の浸水や直射日光・ドライヤーでの急乾燥で細かいひび割れが起きやすいため、水かけ使用＋自然陰干しで管理する。"
     ],
@@ -428,9 +428,9 @@
       "水没保管禁止・急乾燥厳禁など保管管理に注意が必要"
     ],
     "sources": [
-      { "label": "国内販売店公開スペック（SS-400 / P-304）" }
+      { "label": "ナニワ研磨工業公式 エビ印 本職超セラミックス砥石［台付］", "url": "https://www.naniwa-kenma.co.jp/products/post-65" }
     ],
-    "last_verified": null
+    "last_verified": "2026-12-21"
   },
   {
     "id": "naniwa-chosera-800",
@@ -452,8 +452,8 @@
     "recommended_hrc_max": 66,
     "high_carbide_capable": true,
     "price_jpy_est": 8800,
-    "verification_status": "販売店",
-    "official_notes": "マグネシア製法の水かけ即研ぎ中砥石。台付きSS-800（25mm厚）および台なしP-308（20mm厚）として流通。平均粒径(μm)は非公表。",
+    "verification_status": "公式",
+    "official_notes": "ナニワ研磨工業公式記載（SS-800 / 210×70×25mm / JAN: 4955571255105 / ドレッシングストーン付 / 水に浸ける必要はありません）。台なし20mm厚仕様（P-308）も流通。平均粒径(μm)は非公表。",
     "field_notes": [
       "#800表記ながら仕上がりが比較的細かく、#3000仕上砥へのベース中砥として組み合わせやすい。",
       "水没保管や急乾燥による表面クラックを防ぐため、水かけ即研ぎ＋陰干し運用とする。"
@@ -468,9 +468,9 @@
       "マグネシア結合剤のため浸け置き・急乾燥に注意が必要"
     ],
     "sources": [
-      { "label": "国内販売店公開スペック（SS-800 / P-308）" }
+      { "label": "ナニワ研磨工業公式 エビ印 本職超セラミックス砥石［台付］", "url": "https://www.naniwa-kenma.co.jp/products/post-65" }
     ],
-    "last_verified": null
+    "last_verified": "2026-12-21"
   },
   {
     "id": "naniwa-chosera-1000",
@@ -492,8 +492,8 @@
     "recommended_hrc_max": 66,
     "high_carbide_capable": true,
     "price_jpy_est": 9500,
-    "verification_status": "販売店",
-    "official_notes": "チョセラシリーズの#1000中砥石。台付きSS-1000（25mm厚）および台なしP-310（20mm厚）として流通。平均粒径(μm)は非公表。",
+    "verification_status": "公式",
+    "official_notes": "ナニワ研磨工業公式記載（SS-1000 / 210×70×25mm / JAN: 4955571255112 / ドレッシングストーン付 / 水に浸ける必要はありません）。台なし20mm厚仕様（P-310）も流通。平均粒径(μm)は非公表。",
     "field_notes": [
       "シャプトン黒幕#1000より仕上がりが細かめで、1本で日常の洋包丁〜和包丁を整えたい用途に向く。",
       "浸け置き保管は避け、使用後は自然陰干しで乾燥させる。"
@@ -508,9 +508,9 @@
       "大きく鈍った刃の削り落とし速度では#800や黒幕#1000の方が速い"
     ],
     "sources": [
-      { "label": "国内販売店公開スペック（SS-1000 / P-310）" }
+      { "label": "ナニワ研磨工業公式 エビ印 本職超セラミックス砥石［台付］", "url": "https://www.naniwa-kenma.co.jp/products/post-65" }
     ],
-    "last_verified": null
+    "last_verified": "2026-12-21"
   },
   {
     "id": "naniwa-chosera-3000",
@@ -532,8 +532,8 @@
     "recommended_hrc_max": 66,
     "high_carbide_capable": true,
     "price_jpy_est": 13500,
-    "verification_status": "販売店",
-    "official_notes": "ナニワの上位マグネシア製法#3000仕上砥石。台付きSS-3000（25mm厚）および台なしP-330（20mm厚）として流通。平均粒径(μm)は非公表。",
+    "verification_status": "公式",
+    "official_notes": "ナニワ研磨工業公式記載（SS-3000 / 210×70×25mm / JAN: 4955571255167 / ドレッシングストーン付 / 水に浸ける必要はありません）。台なし20mm厚仕様（P-330）も流通。平均粒径(μm)は非公表。",
     "field_notes": [
       "高番手マグネシア砥石のため、乾燥時の急激な温度変化や直射日光によるひび割れ防止を徹底する必要がある。"
     ],
@@ -547,9 +547,9 @@
       "保管環境（急乾燥・凍結・浸水）に注意が必要"
     ],
     "sources": [
-      { "label": "国内販売店公開スペック（SS-3000 / P-330）" }
+      { "label": "ナニワ研磨工業公式 エビ印 本職超セラミックス砥石［台付］", "url": "https://www.naniwa-kenma.co.jp/products/post-65" }
     ],
-    "last_verified": null
+    "last_verified": "2026-12-21"
   },
   {
     "id": "naniwa-goken-kagayaki-1000",
@@ -571,11 +571,11 @@
     "recommended_hrc_max": 64,
     "high_carbide_capable": true,
     "price_jpy_est": 3320,
-    "verification_status": "販売店",
-    "official_notes": "厚さ10mmの砥石に収納ケース兼研ぎ台が付属する水かけ即研ぎモデル（品番NK-2010、サイズ210×70×10mm。※20mm厚仕様は別品番NK-2210）。",
+    "verification_status": "公式",
+    "official_notes": "ナニワ研磨工業公式記載にて「砥石表面を水で濡らしてすぐにお使いいただけます。水に浸ける必要はありません。10mm厚、Twinもございます。」と明記。本項目は10mm厚モデル（NK-2010 / 210×70×10mm / 収納ケース兼研ぎ台付）。※20mm厚モデルは別品番NK-2210。",
     "field_notes": [
       "10mm厚と薄型にすることで価格を3,000円台前半に抑えており、ケースを研ぎ台にして高さを確保できる。",
-      "マグネシア系のため浸け置き保管は避け、使用後は陰干し乾燥とする。"
+      "一部販売店ページで浸水案内が見られる場合があるが、メーカー公式仕様では事前浸水不要（水かけ即使用可）となっている。"
     ],
     "pros": [
       "3,000円台前半で水かけ即研ぎ＋ケース兼研ぎ台付きを導入可能",
@@ -587,9 +587,9 @@
       "平均粒径（μm）は非公表"
     ],
     "sources": [
-      { "label": "国内販売店公開スペック（ナニワ 剛研 輝 10mm #1000 NK-2010）" }
+      { "label": "ナニワ研磨工業公式 剛研 輝 ＜かがやき＞", "url": "https://www.naniwa-kenma.co.jp/products/post-81" }
     ],
-    "last_verified": null
+    "last_verified": "2026-12-21"
   },
   {
     "id": "suehiro-cerax-1000",
