@@ -590,7 +590,7 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                       <tr key={item.id} className="hover:bg-slate-50/80 transition-colors">
                         <td className="px-2 py-2 align-top">
                           <a
-                            href={`/items/${item.id}`}
+                            href={`/items/${item.id}/`}
                             className="block font-bold text-slate-900 hover:text-sky-700 leading-tight break-words"
                           >
                             {item.name}
@@ -689,7 +689,7 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                             </span>
                           </div>
                           <a
-                            href={`/items/${item.id}`}
+                            href={`/items/${item.id}/`}
                             className="font-bold text-slate-900 hover:text-sky-700 inline-flex items-center gap-1"
                           >
                             {item.name}
@@ -785,7 +785,7 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                     </div>
 
                     <a
-                      href={`/items/${item.id}`}
+                      href={`/items/${item.id}/`}
                       className="mt-2 block text-sm font-bold text-slate-900 hover:text-sky-700 leading-snug"
                     >
                       {item.name}
@@ -839,7 +839,7 @@ export const WhetstoneExplorer: React.FC<WhetstoneExplorerProps> = ({
                       {item.model_code}
                     </span>
                     <a
-                      href={`/items/${item.id}`}
+                      href={`/items/${item.id}/`}
                       className="inline-flex items-center gap-1 text-xs font-bold text-sky-700 hover:underline"
                     >
                       詳細スペック

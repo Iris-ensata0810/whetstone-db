@@ -97,7 +97,7 @@ export const CompareModal: React.FC<CompareModalProps> = ({
                           {item.brand} / {item.series}
                         </div>
                         <a
-                          href={`/items/${item.id}`}
+                          href={`/items/${item.id}/`}
                           className="mt-0.5 block text-sm font-bold text-slate-900 hover:text-sky-700 leading-snug"
                         >
                           {item.name}
@@ -287,7 +287,7 @@ export const CompareModal: React.FC<CompareModalProps> = ({
                     className="p-3 border-r border-slate-200 last:border-r-0"
                   >
                     <a
-                      href={`/items/${item.id}`}
+                      href={`/items/${item.id}/`}
                       className="inline-flex items-center gap-1 rounded-sm border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800 hover:border-slate-900 hover:text-slate-900"
                     >
                       詳細を見る

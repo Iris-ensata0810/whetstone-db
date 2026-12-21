@@ -353,7 +353,7 @@ export const SteelDiagnosticPanel: React.FC<SteelDiagnosticPanelProps> = ({
 
                   <div className="mt-2 flex flex-wrap items-baseline justify-between gap-2">
                     <a
-                      href={`/items/${step.stone.id}`}
+                      href={`/items/${step.stone.id}/`}
                       className="text-sm font-bold text-slate-900 hover:text-sky-700 underline decoration-slate-300 underline-offset-2"
                     >
                       {step.stone.name}
