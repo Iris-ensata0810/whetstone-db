@@ -11,7 +11,48 @@ const {
   description = '包丁鋼材（VG10・青紙2号・白紙2号・銀三・SG2・HAP40・ZDP-189等）と市販砥石（シャプトン・チョセラ・スエヒロ・キング・アトマ）を番手・平均粒径・結合剤・浸水要否・適合HRCで横断比較＆最適ステップ診断できるデータベース。',
 } = Astro.props;
 
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://whetstone-db.pages.dev');
+const siteOrigin = Astro.site ?? new URL('https://whetstone-db.soushiman190810.workers.dev');
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin);
+const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const isHome = Astro.url.pathname === '/';
+const jsonLd = isHome
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'WHETSTONE SPEC DB',
+      url: new URL('/', siteOrigin).href,
+      description,
+      inLanguage: 'ja',
+    }
+  : {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebPage',
+          name: title,
+          url: canonicalUrl.href,
+          description,
+          inLanguage: 'ja',
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'WHETSTONE SPEC DB',
+              item: new URL('/', siteOrigin).href,
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: title.replace(/\s*\|\s*WHETSTONE SPEC DB$/, ''),
+              item: canonicalUrl.href,
+            },
+          ],
+        },
+      ],
+    };
 ---
 
 <!doctype html>
@@ -32,6 +73,10 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://whetston
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <title>{title}</title>
+    {googleVerification && (
+      <meta name="google-site-verification" content={googleVerification} />
+    )}
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -104,7 +149,10 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://whetston
           </div>
         </div>
         <div class="mt-8 border-t border-slate-200 pt-4 text-[11px] text-slate-500 flex flex-wrap justify-between gap-2">
-          <span>&copy; 2026 WHETSTONE SPEC DB</span>
+          <div class="flex flex-wrap items-center gap-4">
+            <span>&copy; 2026 WHETSTONE SPEC DB</span>
+            <a href="/privacy/" class="hover:text-slate-900 underline">プライバシーポリシー・免責事項</a>
+          </div>
           <span>※掲載の参考価格は目安であり、販売店や時期により変動します。</span>
         </div>
       </div>
