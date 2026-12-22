@@ -11,7 +11,7 @@ const {
   description = '包丁鋼材（VG10・青紙2号・白紙2号・銀三・SG2・HAP40・ZDP-189等）と市販砥石（シャプトン・チョセラ・スエヒロ・キング・アトマ）を番手・平均粒径・結合剤・浸水要否・適合HRCで横断比較＆最適ステップ診断できるデータベース。',
 } = Astro.props;
 
-const siteOrigin = Astro.site ?? new URL('https://whetstone-db.soushiman190810.workers.dev');
+const siteOrigin = Astro.site ?? new URL('https://whetstone-db.gear-index.workers.dev');
 const canonicalUrl = new URL(Astro.url.pathname, siteOrigin);
 const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || '1-VPT0x5tKYa5sLNyCvq3ohTZrvJOUZqm6oWfnE7TQk';
 const isHome = Astro.url.pathname === '/';
